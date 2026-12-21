@@ -9,4 +9,4 @@ A small, native menu bar client for [Walltaker](https://www.walltaker.com).
 
 ## Installation
 
-Simply download Walltaker.app from the releases section, copy it to your Applications folder and run it.
+Simply download Walltaker.app from the releases section, unzip and copy it to your Applications folder and run it.
